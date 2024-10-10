@@ -11,5 +11,8 @@ Los pasos para crear un proyecto en **NETBEANS**
 5. Hacemos click en la palabra finish 
 ![image](https://github.com/user-attachments/assets/d6b3950e-113e-4683-8dac-1dec31dc28be)
 ![image](https://github.com/user-attachments/assets/c064ef1f-32e9-47aa-b60f-336781f128d3)
+6.Ingresamos a nuestro proyecto java
+![image](https://github.com/user-attachments/assets/a27152a7-a0e1-477d-a321-3c27f7a4d0ed)
+
 
 FORMATO MACKDOWN
