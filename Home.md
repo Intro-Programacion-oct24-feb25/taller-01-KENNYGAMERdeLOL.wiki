@@ -13,6 +13,8 @@ Los pasos para crear un proyecto en **NETBEANS**
 ![image](https://github.com/user-attachments/assets/c064ef1f-32e9-47aa-b60f-336781f128d3)
 6.Ingresamos a nuestro proyecto java
 ![image](https://github.com/user-attachments/assets/a27152a7-a0e1-477d-a321-3c27f7a4d0ed)
+7.Ingresamos un codigo y entre las comillas escribimo cualquier cosa
+![image](https://github.com/user-attachments/assets/06f966ad-7db5-405d-bc9d-27ca2e0aaec6)
 
 
 FORMATO MACKDOWN
