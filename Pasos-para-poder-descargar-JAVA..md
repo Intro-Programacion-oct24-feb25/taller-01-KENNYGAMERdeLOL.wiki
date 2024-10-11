@@ -9,5 +9,8 @@ Pasos para descargar e instalar JAVA
 ![image](https://github.com/user-attachments/assets/86aabb19-ce5c-471a-9369-c23cb7aa961a)
 5. Una vez que hemos aceptado todo los términos esperamos a que se realice la copia de nuevos archivos dentro de JAVA 
 ![image](https://github.com/user-attachments/assets/69550453-49f7-4727-a493-e03c0e7ceaac)
+6. Después de haber concluido con todos los pasos nuestra descarga e instalación de JAVA en nuestros equipos habrá concluido 
+![image](https://github.com/user-attachments/assets/ab7b069e-b8ae-4f86-b258-274f4343844c)
+
 
 
